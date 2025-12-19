@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_Type Variant SKU_MuiButtonBase-root _fc6841</name>
+   <tag></tag>
+   <elementGuidId>04310aaa-4d3a-4805-8abe-985669b3c782</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>(//button[@type='button'])[31]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>button.MuiButtonBase-root.MuiButton-root.MuiButton-contained.MuiButton-containedPrimary.MuiButton-sizeMedium.MuiButton-containedSizeMedium.MuiButton-colorPrimary.Mui-focusVisible.MuiButton-root.MuiButton-contained.MuiButton-containedPrimary.MuiButton-sizeMedium.MuiButton-containedSizeMedium.MuiButton-colorPrimary.col-span-1.row-span-1.css-1abvrni-MuiButtonBase-root-MuiButton-root</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>34a94dda-e93c-4aea-9b9c-9753e405e26a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-sizeMedium MuiButton-containedSizeMedium MuiButton-colorPrimary Mui-focusVisible MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-sizeMedium MuiButton-containedSizeMedium MuiButton-colorPrimary col-span-1 row-span-1 css-1abvrni-MuiButtonBase-root-MuiButton-root</value>
+      <webElementGuid>590a99dc-65a6-40ff-893d-bf105c253e5d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tabindex</name>
+      <type>Main</type>
+      <value>0</value>
+      <webElementGuid>2c4a267e-3330-4595-ba71-ebcf1dd695fe</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>35283ab1-64e5-402c-8ea0-c134461ba238</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Search Variant</value>
+      <webElementGuid>e458b53d-14bb-4b12-851a-aae00fc02c21</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;root&quot;)/div[@class=&quot;h-screen max-h-screen overflow-auto flex flex-col&quot;]/div[@class=&quot;flex flex-1&quot;]/div[@class=&quot;w-full h-full p-4 bg-gray-200 overflow-hidden&quot;]/div[@class=&quot;bg-white rounded-md shadow-md h-[98%] max-h-[98%] overflow-hidden&quot;]/div[@class=&quot;bg-white w-full h-full p-4&quot;]/div[@class=&quot;fixed inset-0 z-50 bg-black bg-opacity-50 flex items-center justify-center&quot;]/div[@class=&quot;popup bg-white rounded-xl p-4 pb-10 relative z-[60] max-w-[1096px] w-full max-h-[650px] overflow-auto flex flex-col gap-2&quot;]/div[@class=&quot;w-full grid&quot;]/div[@class=&quot;row-2 py-2 pb-6 px-4 grid grid-cols-[14%_1fr_24%_1fr] items-center grid-rows-[1fr_1fr_20%] gap-x-3 gap-y-4 border-b-[1px] border-b-slate-400&quot;]/div[@class=&quot;col-span-2 items-center gap-2 grid grid-cols-[27%_1fr]&quot;]/button[@class=&quot;MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-sizeMedium MuiButton-containedSizeMedium MuiButton-colorPrimary Mui-focusVisible MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-sizeMedium MuiButton-containedSizeMedium MuiButton-colorPrimary col-span-1 row-span-1 css-1abvrni-MuiButtonBase-root-MuiButton-root&quot;]</value>
+      <webElementGuid>69a933a7-f3e1-47e0-8a2a-66c8fc783bd3</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>(//button[@type='button'])[31]</value>
+      <webElementGuid>4e332633-e7d6-4189-98a7-9689c6097115</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='root']/div[2]/div[2]/div[2]/div/div/div[3]/div/div/div[2]/div/button</value>
+      <webElementGuid>d9223ed5-e970-4727-96da-02f18421ade9</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Type Variant SKU'])[1]/following::button[1]</value>
+      <webElementGuid>a7b8e34e-35b0-412c-ae13-1a8e68c8fb84</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Search Customer'])[1]/following::button[1]</value>
+      <webElementGuid>52530c02-2fda-49cd-b7fd-305003e8c204</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Quantity'])[1]/preceding::button[1]</value>
+      <webElementGuid>601d828b-83d2-4583-9f2f-b54f390eb4d4</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Add product'])[1]/preceding::button[1]</value>
+      <webElementGuid>236009e1-5fe7-432e-b783-f6e4ae4fcd84</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Search Variant']/parent::*</value>
+      <webElementGuid>68719363-9c16-4128-b373-76166f6a3424</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[3]/div/div/div[2]/div/button</value>
+      <webElementGuid>18e9b4ae-aa97-4ad0-ad5a-dfce8b177e4d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[@type = 'button' and (text() = 'Search Variant' or . = 'Search Variant')]</value>
+      <webElementGuid>41c12b2c-7d36-4ab6-8a66-48804b3163b0</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_Invoice_Text ml-4</name>
+   <tag></tag>
+   <elementGuidId>29f7a95a-6fe2-42bf-932e-429e995fdda9</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='root']/div[2]/div[2]/div/div/div[3]/div[2]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>b1c84718-2108-4543-a3b5-249ae5ad4f6a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>Text ml-4</value>
+      <webElementGuid>8257cd46-6ec7-4252-82a2-937286f62718</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Inventory</value>
+      <webElementGuid>08a1d8c6-5429-4c61-8eac-69f7c93aec72</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;root&quot;)/div[@class=&quot;h-screen max-h-screen overflow-auto flex flex-col&quot;]/div[@class=&quot;flex flex-1&quot;]/div[@class=&quot;NavBar w-52 bg-white h-full flex flex-col shadow-md transition-all duration-300&quot;]/div[@class=&quot;NavItems flex flex-col&quot;]/div[@class=&quot;ListMenu py-3 px-4 flex items-center w-full cursor-pointer  transition-all duration-100 bg-white text-[#70747b] font-medium hover:bg-[#f2f2f2]&quot;]/div[@class=&quot;Text ml-4&quot;]</value>
+      <webElementGuid>f5844273-0d19-49e9-84c1-2e2d8f872d6c</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='root']/div[2]/div[2]/div/div/div[3]/div[2]</value>
+      <webElementGuid>bcdb5d23-ba19-4659-8e95-17d67fcdd9dc</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Invoice'])[1]/following::div[3]</value>
+      <webElementGuid>47adfb49-583c-49eb-a839-1270b1d52745</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Dashboard'])[1]/following::div[6]</value>
+      <webElementGuid>3854c3e5-739d-4ec4-88d6-a4f3a961a70f</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Product'])[1]/preceding::div[2]</value>
+      <webElementGuid>a6bea589-a6c5-4f38-b5c3-1018aeea7309</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Category'])[1]/preceding::div[5]</value>
+      <webElementGuid>e6d571a0-cf1b-41d0-b691-6dead0dd0b69</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Inventory']/parent::*</value>
+      <webElementGuid>5c044009-f099-4ec1-be3e-f4af1fb282a5</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[3]/div[2]</value>
+      <webElementGuid>628b75b2-037c-4739-b7e6-35c3c8600f46</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[(text() = 'Inventory' or . = 'Inventory')]</value>
+      <webElementGuid>9d3aeae0-1836-466b-8103-a0683e67083f</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

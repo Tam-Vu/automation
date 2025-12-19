@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_Role_p-4</name>
+   <tag></tag>
+   <elementGuidId>2b1eb141-c4ab-4bff-9082-eff3005ca679</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='root']/div[2]/div[2]/div[2]/div/div</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>a1c527dc-ed86-456c-a45a-1d5341ab95ae</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>p-4</value>
+      <webElementGuid>1dd9be11-85dc-4649-9d6c-52ccd9a61dad</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>GeneralIncomeStaffFrom: To: Total Sold Product+2.5%0productsTotal Revenue+2.5%0 ₫DongTotal Expense+2.5%0 ₫DongOrder Payment MethodCashQROngoing PromotionColumns0FiltersDensityExportIdPromotion NameStatusStart DateFinish DateTotal Quantity SoldTotal Revenue1hellloOn Going11-19-202411-21-203000 ₫1–1 of 1</value>
+      <webElementGuid>cc157bc9-5498-49ac-9e18-2b617d0386aa</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;root&quot;)/div[@class=&quot;h-screen max-h-screen overflow-auto flex flex-col&quot;]/div[@class=&quot;flex flex-1&quot;]/div[@class=&quot;w-full h-full p-4 bg-gray-200 overflow-hidden&quot;]/div[@class=&quot;bg-white rounded-md shadow-md h-[98%] max-h-[98%] overflow-hidden&quot;]/div[@class=&quot;p-4&quot;]</value>
+      <webElementGuid>4193a460-5c0c-46bf-95ab-bb3c0f182e05</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='root']/div[2]/div[2]/div[2]/div/div</value>
+      <webElementGuid>8e30e806-39d6-46fd-9382-b806bba4837a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Role'])[1]/following::div[3]</value>
+      <webElementGuid>342d1cfa-4312-46a0-913a-39d17df9991d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Repair'])[1]/following::div[6]</value>
+      <webElementGuid>4f0b5010-f928-4c60-b9f2-bfdb3d16d5cc</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[2]/div[2]/div[2]/div/div</value>
+      <webElementGuid>2cab871e-d161-47de-a82e-2adfc5de7980</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[(text() = 'GeneralIncomeStaffFrom: To: Total Sold Product+2.5%0productsTotal Revenue+2.5%0 ₫DongTotal Expense+2.5%0 ₫DongOrder Payment MethodCashQROngoing PromotionColumns0FiltersDensityExportIdPromotion NameStatusStart DateFinish DateTotal Quantity SoldTotal Revenue1hellloOn Going11-19-202411-21-203000 ₫1–1 of 1' or . = 'GeneralIncomeStaffFrom: To: Total Sold Product+2.5%0productsTotal Revenue+2.5%0 ₫DongTotal Expense+2.5%0 ₫DongOrder Payment MethodCashQROngoing PromotionColumns0FiltersDensityExportIdPromotion NameStatusStart DateFinish DateTotal Quantity SoldTotal Revenue1hellloOn Going11-19-202411-21-203000 ₫1–1 of 1')]</value>
+      <webElementGuid>597d366a-c72f-4d7c-959b-5ca31c03964e</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

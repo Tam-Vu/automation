@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>svg_office laptop update_MuiSvgIcon-root Mu_85cf6a</name>
+   <tag></tag>
+   <elementGuidId>0028d237-06b0-4a8d-9037-8768b7dec756</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>(.//*[normalize-space(text()) and normalize-space(.)='office laptop update'])[1]/following::*[name()='svg'][1]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>svg</value>
+      <webElementGuid>b7aba7e4-7098-4404-bad1-73d85acfb16f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>MuiSvgIcon-root MuiSvgIcon-fontSizeSmall css-120dh41-MuiSvgIcon-root</value>
+      <webElementGuid>f7c21c36-50de-4550-9e50-7b9845c44ccc</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>focusable</name>
+      <type>Main</type>
+      <value>false</value>
+      <webElementGuid>4e82440d-8450-44ac-8578-66e89f1f36fa</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>aria-hidden</name>
+      <type>Main</type>
+      <value>true</value>
+      <webElementGuid>2772ebcc-539a-48d3-9377-b6c163f5c565</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>viewBox</name>
+      <type>Main</type>
+      <value>0 0 24 24</value>
+      <webElementGuid>9d145b36-f65d-49cb-865d-1dd8754caee8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-testid</name>
+      <type>Main</type>
+      <value>ModeEditIcon</value>
+      <webElementGuid>a4a32187-d631-42fe-ae15-5eb6cd77d87c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;root&quot;)/div[@class=&quot;h-screen max-h-screen overflow-auto flex flex-col&quot;]/div[@class=&quot;flex flex-1&quot;]/div[@class=&quot;w-full h-full p-4 bg-gray-200 overflow-hidden&quot;]/div[@class=&quot;bg-white rounded-md shadow-md h-[98%] max-h-[98%] overflow-hidden&quot;]/div[@class=&quot;w-full p-4&quot;]/div[@class=&quot;MuiDataGrid-root MuiDataGrid-root--densityStandard MuiDataGrid-withBorderColor css-5wdp45-MuiDataGrid-root&quot;]/div[@class=&quot;MuiDataGrid-main css-1bgckiu-MuiDataGrid-main&quot;]/div[@class=&quot;MuiDataGrid-virtualScroller css-1vigakz-MuiDataGrid-virtualScroller&quot;]/div[@class=&quot;MuiDataGrid-virtualScrollerContent css-aymtem-MuiDataGrid-virtualScrollerContent&quot;]/div[@class=&quot;MuiDataGrid-virtualScrollerRenderZone css-11dqcl8-MuiDataGrid-virtualScrollerRenderZone&quot;]/div[@class=&quot;MuiDataGrid-row&quot;]/div[@class=&quot;MuiDataGrid-cell MuiDataGrid-cell--textCenter MuiDataGrid-cell--flex&quot;]/div[@class=&quot;MuiDataGrid-actionsCell&quot;]/button[@class=&quot;MuiButtonBase-root MuiIconButton-root MuiIconButton-sizeSmall hover:bg-transparent css-16qt767-MuiButtonBase-root-MuiIconButton-root&quot;]/svg[@class=&quot;MuiSvgIcon-root MuiSvgIcon-fontSizeSmall css-120dh41-MuiSvgIcon-root&quot;]</value>
+      <webElementGuid>1e51d12e-5219-49a7-a261-fc5297bcef09</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='office laptop update'])[1]/following::*[name()='svg'][1]</value>
+      <webElementGuid>eea05654-cff3-4243-901d-022a88063ab8</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='phone'])[1]/following::*[name()='svg'][2]</value>
+      <webElementGuid>48120fe5-9224-4c59-a1f3-641dd3848182</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='gaming laptop'])[1]/preceding::*[name()='svg'][1]</value>
+      <webElementGuid>8ae6d8ee-00be-4d2e-98cf-e05a029a7999</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

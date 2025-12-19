@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>svg_Updatepromotion_MuiSvgIcon-root MuiSvgI_57afec</name>
+   <tag></tag>
+   <elementGuidId>3e596af6-3136-450f-ab0c-721267f27a4a</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>(.//*[normalize-space(text()) and normalize-space(.)='test update'])[2]/following::*[name()='svg'][6]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>svg</value>
+      <webElementGuid>1f1c4b33-20c1-4a1c-b0bc-0544bd0406e4</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>MuiSvgIcon-root MuiSvgIcon-fontSizeMedium hover:bg-slate-100 rounded-full cursor-pointer p-[2px] css-jt67au-MuiSvgIcon-root</value>
+      <webElementGuid>c11a48df-93d4-4349-af7d-f7533f1593cb</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>focusable</name>
+      <type>Main</type>
+      <value>false</value>
+      <webElementGuid>511253dc-0454-4874-9237-d2ddf810c8d8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>aria-hidden</name>
+      <type>Main</type>
+      <value>true</value>
+      <webElementGuid>7dc27649-286e-4a06-bac9-beed2ea16196</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>viewBox</name>
+      <type>Main</type>
+      <value>0 0 24 24</value>
+      <webElementGuid>31798e32-7189-4787-8677-13445544b321</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-testid</name>
+      <type>Main</type>
+      <value>EditIcon</value>
+      <webElementGuid>b0cbb4e4-3263-4c14-afec-51082e6fc1f9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;root&quot;)/div[@class=&quot;h-screen max-h-screen overflow-auto flex flex-col&quot;]/div[@class=&quot;flex flex-1&quot;]/div[@class=&quot;w-full h-full p-4 bg-gray-200 overflow-hidden&quot;]/div[@class=&quot;bg-white rounded-md shadow-md h-[98%] max-h-[98%] overflow-hidden&quot;]/div[@class=&quot;bg-white w-full h-full p-4&quot;]/div[@class=&quot;fixed inset-0 z-50 bg-black bg-opacity-50 flex items-center justify-center&quot;]/div[@class=&quot;popup bg-white rounded-xl p-4 w-2/3 min-w-[390px] max-h-[80%] overflow-y-auto relative flex flex-col gap-2&quot;]/div[@class=&quot;flex justify-between items-center&quot;]/svg[@class=&quot;MuiSvgIcon-root MuiSvgIcon-fontSizeMedium hover:bg-slate-100 rounded-full cursor-pointer p-[2px] css-jt67au-MuiSvgIcon-root&quot;]</value>
+      <webElementGuid>d7058628-3716-4084-bfb6-258857e76bae</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='test update'])[2]/following::*[name()='svg'][6]</value>
+      <webElementGuid>0a713c24-42db-4624-9c96-06e71a4268ea</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Name'])[2]/preceding::*[name()='svg'][1]</value>
+      <webElementGuid>bf16994a-9a35-4982-ae7e-9b867146ecb0</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Description'])[2]/preceding::*[name()='svg'][1]</value>
+      <webElementGuid>c271763f-1ba4-4fc0-bcba-164cb88ecf46</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

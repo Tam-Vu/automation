@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_Staff_ListMenu py-3 px-4 flex items-cen_b65438</name>
+   <tag></tag>
+   <elementGuidId>0ae28bb7-d1bd-42b0-99fa-b3e2d5ffaaac</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='root']/div[2]/div[2]/div/div/div[9]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>aaba378b-fcbc-4876-b8bd-719662d5cc57</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>ListMenu py-3 px-4 flex items-center w-full cursor-pointer  transition-all duration-100 bg-white text-[#70747b] font-medium hover:bg-[#f2f2f2]</value>
+      <webElementGuid>61a374d4-30b2-4c7a-b94c-2010f511844a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Promotion</value>
+      <webElementGuid>65b54cb2-cf60-4e9a-8b25-48000816131d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;root&quot;)/div[@class=&quot;h-screen max-h-screen overflow-auto flex flex-col&quot;]/div[@class=&quot;flex flex-1&quot;]/div[@class=&quot;NavBar w-52 bg-white h-full flex flex-col shadow-md transition-all duration-300&quot;]/div[@class=&quot;NavItems flex flex-col&quot;]/div[@class=&quot;ListMenu py-3 px-4 flex items-center w-full cursor-pointer  transition-all duration-100 bg-white text-[#70747b] font-medium hover:bg-[#f2f2f2]&quot;]</value>
+      <webElementGuid>9ce05f56-960b-44e8-b4b8-85712ff6aa5e</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='root']/div[2]/div[2]/div/div/div[9]</value>
+      <webElementGuid>d3dc1ab8-738b-43ff-9ba4-9e7833f81685</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Staff'])[2]/following::div[1]</value>
+      <webElementGuid>7e715747-8a19-4db3-a8ca-0fb7d33d2623</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Customer'])[1]/following::div[4]</value>
+      <webElementGuid>75d49699-0ec4-48f8-8d4e-bb943b684540</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Warranty'])[1]/preceding::div[4]</value>
+      <webElementGuid>df4e7125-f014-45e4-a65c-c74820b2d02b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[9]</value>
+      <webElementGuid>c7c0e52f-e278-4121-897f-61233181c69c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[(text() = 'Promotion' or . = 'Promotion')]</value>
+      <webElementGuid>adefdd4f-2174-42ad-afe7-558e0fe113fc</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

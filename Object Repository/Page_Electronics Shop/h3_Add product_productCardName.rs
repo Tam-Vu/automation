@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>h3_Add product_productCardName</name>
+   <tag></tag>
+   <elementGuidId>a6553caa-a23a-4684-9e7b-372f10e745d5</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//h3[@id='productCardName']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#productCardName</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>h3</value>
+      <webElementGuid>f5390b7c-ed7f-48ea-aee2-94861c991822</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>productCardName</value>
+      <webElementGuid>24607ece-466e-456b-8749-7342816cd081</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>product-name text-lg font-semibold</value>
+      <webElementGuid>c025c1da-271e-48c1-89b9-185206e1595e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Laptop Acer 15 inch</value>
+      <webElementGuid>85e26426-2b6a-4760-b249-bdd753cbf85a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;productGallery&quot;)/div[@class=&quot;product-card w-[238px] h-[285px] bg-white rounded-lg border border-y-zinc-200 shadow-md shadow-slate-300 transform transition duration-300 hover:shadow-lg hover:shadow-slate-400 cursor-pointer&quot;]/div[@class=&quot;product-info w-full p-4&quot;]/h3[@id=&quot;productCardName&quot;]</value>
+      <webElementGuid>5937222d-baae-424b-8c86-d1d95cae192c</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//h3[@id='productCardName']</value>
+      <webElementGuid>77572b84-3193-4a30-a3ce-ed6eb20b39cb</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='productGallery']/div/div[2]/h3</value>
+      <webElementGuid>ff7bbb7e-7898-4d93-8ffc-50d6e3789199</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Add product'])[1]/following::h3[1]</value>
+      <webElementGuid>e118b516-f91b-4b4c-8f1e-d2bc90bf56cf</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Product'])[2]/following::h3[1]</value>
+      <webElementGuid>68b1b4fd-08e9-4520-8126-bf6b3f923ca3</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='in stock'])[1]/preceding::h3[1]</value>
+      <webElementGuid>82b2ef16-f39a-41ac-87b8-3772af3f1d7b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Laptop Acer 15 inch']/parent::*</value>
+      <webElementGuid>955c3609-6a95-4ca5-9f2b-2c63bc96cf4c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//h3</value>
+      <webElementGuid>3996c1b5-f085-4f44-ab49-ea673ddc9be8</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//h3[@id = 'productCardName' and (text() = 'Laptop Acer 15 inch' or . = 'Laptop Acer 15 inch')]</value>
+      <webElementGuid>2ef5207c-c3ac-4df9-98cd-10f6ead52f8f</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

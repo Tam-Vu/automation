@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>svg_Pay Invoice_MuiSvgIcon-root MuiSvgIcon-_a03046</name>
+   <tag></tag>
+   <elementGuidId>a9f59287-e68b-4885-a849-ec980d122059</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>(.//*[normalize-space(text()) and normalize-space(.)='Pay Invoice'])[1]/following::*[name()='svg'][1]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>svg</value>
+      <webElementGuid>9fe50c35-fa89-46a6-93ee-3a848416f984</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>MuiSvgIcon-root MuiSvgIcon-fontSizeMedium cursor-pointer hover:bg-slate-100 mb-2 rounded-full css-m49o8s-MuiSvgIcon-root</value>
+      <webElementGuid>c04673c5-8e61-4e5a-aa4e-de56f674cc89</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>focusable</name>
+      <type>Main</type>
+      <value>false</value>
+      <webElementGuid>4cd4603d-52a1-4006-ab40-f52725940a9d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>aria-hidden</name>
+      <type>Main</type>
+      <value>true</value>
+      <webElementGuid>c28e7947-2e93-4284-a163-65565a30c4bf</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>viewBox</name>
+      <type>Main</type>
+      <value>0 0 24 24</value>
+      <webElementGuid>d736feda-6c79-40b7-8dd4-74a83a17a007</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-testid</name>
+      <type>Main</type>
+      <value>CloseIcon</value>
+      <webElementGuid>5e8081fe-ac7f-479b-8726-77ca018ef1fd</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;root&quot;)/div[@class=&quot;h-screen max-h-screen overflow-auto flex flex-col&quot;]/div[@class=&quot;flex flex-1&quot;]/div[@class=&quot;w-full h-full p-4 bg-gray-200 overflow-hidden&quot;]/div[@class=&quot;bg-white rounded-md shadow-md h-[98%] max-h-[98%] overflow-hidden&quot;]/div[@class=&quot;bg-white w-full h-full p-4&quot;]/div[@class=&quot;fixed inset-0 z-50 bg-black bg-opacity-50 flex items-center justify-center&quot;]/div[@class=&quot;popup bg-white rounded-xl p-4 max-w-[1096px] w-full max-h-[650px] overflow-auto relative&quot;]/div[@class=&quot;header w-full px-2 py-2 flex flex-row items-center justify-between border-b-[1px] border-b-slate-400 mb-2&quot;]/svg[@class=&quot;MuiSvgIcon-root MuiSvgIcon-fontSizeMedium cursor-pointer hover:bg-slate-100 mb-2 rounded-full css-m49o8s-MuiSvgIcon-root&quot;]</value>
+      <webElementGuid>a20275d4-b9d3-42e2-a6d3-16f3bab24160</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Pay Invoice'])[1]/following::*[name()='svg'][1]</value>
+      <webElementGuid>40b3bb2b-fa9b-4f6d-b10a-d1965b684dae</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='canceled'])[1]/following::*[name()='svg'][5]</value>
+      <webElementGuid>80f0d74e-0763-410c-9cca-4816fec7251e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Columns'])[2]/preceding::*[name()='svg'][1]</value>
+      <webElementGuid>e0add6cb-16fb-4d05-a90f-7d7ac8aa6b02</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

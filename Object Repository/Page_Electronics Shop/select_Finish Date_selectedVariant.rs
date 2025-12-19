@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>select_Finish Date_selectedVariant</name>
+   <tag></tag>
+   <elementGuidId>783c5ea7-543a-4b3d-81ca-1c011e0b3c4d</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>#selectedVariant</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//select[@id='selectedVariant']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>select</value>
+      <webElementGuid>ed707d41-3a05-45dd-919b-a418f83d3635</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>selectedVariant</value>
+      <webElementGuid>33fef056-9353-4fa2-8f47-05055613a278</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>basis-1/2 w-full border border-gray-500 rounded-md p-1 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent hover:border-blue-500</value>
+      <webElementGuid>f99898fd-b303-4b6a-848f-9561a379dd5c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Choose variantXanh - Lớnred - 16inch</value>
+      <webElementGuid>1a723a54-d802-402c-9d86-476a525cb4da</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;selectedVariant&quot;)</value>
+      <webElementGuid>8115b528-3cc9-4168-b855-3348b3916bea</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//select[@id='selectedVariant']</value>
+      <webElementGuid>5d11de50-25a2-4212-be6f-d68e7e47ac98</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//form[@id='addRowForm']/select[2]</value>
+      <webElementGuid>86dc6f8a-65d3-420c-8eef-421f5c3c67c1</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Finish Date'])[2]/following::select[2]</value>
+      <webElementGuid>c76834e5-80f7-4036-b146-98262ae4e44c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Start Date'])[2]/following::select[2]</value>
+      <webElementGuid>399c05d0-8e42-407f-9d73-0375ae89e8be</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Add'])[1]/preceding::select[1]</value>
+      <webElementGuid>d38e2d7e-997b-40b1-901b-ed55cc7c01b4</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Columns'])[2]/preceding::select[1]</value>
+      <webElementGuid>bef9c7aa-3a7e-48b5-8953-aa07aace6ad1</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//select[2]</value>
+      <webElementGuid>884886a0-513e-4ccf-9d2e-7141cd9dd432</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//select[@id = 'selectedVariant' and (text() = 'Choose variantXanh - Lớnred - 16inch' or . = 'Choose variantXanh - Lớnred - 16inch')]</value>
+      <webElementGuid>a5d24eb2-c6e4-496f-ac26-5d5ab0823c6d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//select[@id = 'selectedVariant' and (text() = 'Choose variantred - 16inchXanh - Lớn' or . = 'Choose variantred - 16inchXanh - Lớn')]</value>
+      <webElementGuid>641f5cc7-35b5-42d5-9513-ac3c4f6d1400</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

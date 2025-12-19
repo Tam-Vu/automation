@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_in stock_popup bg-white flex flex-col g_75111e</name>
+   <tag></tag>
+   <elementGuidId>b8d04a00-d658-44fd-99cd-6ca08a4dc506</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='root']/div[2]/div[2]/div[2]/div/div/div[3]/div</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>4ff0e064-4139-42ec-aba9-7677e8e51194</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>popup bg-white flex flex-col gap-4 relative rounded-xl p-4 w-2/3 max-h-[80vh] overflow-hidden</value>
+      <webElementGuid>1fd5e526-673b-452f-9479-d7371345b0a8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Import HistoryColumns1FiltersExportSTTIDDateStaff IDProvider IDTotal Cost1210-19-20251120.000 ₫Rows per page:51–1 of 1</value>
+      <webElementGuid>4d6688cc-8a19-4896-9d7d-bb295e1c313e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;root&quot;)/div[@class=&quot;h-screen max-h-screen overflow-auto flex flex-col&quot;]/div[@class=&quot;flex flex-1&quot;]/div[@class=&quot;w-full h-full p-4 bg-gray-200 overflow-hidden&quot;]/div[@class=&quot;bg-white rounded-md shadow-md h-[98%] max-h-[98%] overflow-hidden&quot;]/div[@class=&quot;container bg-white h-full p-4 flex flex-col gap-4&quot;]/div[@class=&quot;fixed inset-0 z-50 bg-black bg-opacity-50 flex items-center justify-center&quot;]/div[@class=&quot;popup bg-white flex flex-col gap-4 relative rounded-xl p-4 w-2/3 max-h-[80vh] overflow-hidden&quot;]</value>
+      <webElementGuid>add895d3-62aa-4488-b30d-57a31495a68b</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='root']/div[2]/div[2]/div[2]/div/div/div[3]/div</value>
+      <webElementGuid>e19b0eac-4379-4e8b-8cba-cf79b6b7a7b1</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='in stock'])[3]/following::div[16]</value>
+      <webElementGuid>38364623-38a7-4f83-9f29-447a1284d690</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Laptop 15 inch'])[1]/following::div[18]</value>
+      <webElementGuid>b58dbf26-c8e2-476f-a92b-27aadd31449b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[2]/div[2]/div[2]/div/div/div[3]/div</value>
+      <webElementGuid>6b6427f4-d86b-43ec-a98d-286f77b2fb22</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[(text() = 'Import HistoryColumns1FiltersExportSTTIDDateStaff IDProvider IDTotal Cost1210-19-20251120.000 ₫Rows per page:51–1 of 1' or . = 'Import HistoryColumns1FiltersExportSTTIDDateStaff IDProvider IDTotal Cost1210-19-20251120.000 ₫Rows per page:51–1 of 1')]</value>
+      <webElementGuid>7c6485e3-e9d4-4b36-9569-ebdd4c8b531a</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

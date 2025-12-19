@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_Add product_product-image w-full h-57 p_52e6d1</name>
+   <tag></tag>
+   <elementGuidId>a6f2711c-569a-42f7-9ec8-47f47f77785e</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='productGallery']/div/div</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>c6aede27-e5f4-4c88-82d8-9325e8b6fd5c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>product-image w-full h-[57%] p-1 overflow-hidden rounded-t-lg</value>
+      <webElementGuid>8caab5b0-d22f-4882-863c-5dd4dd9193da</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;productGallery&quot;)/div[@class=&quot;product-card w-[238px] h-[285px] bg-white rounded-lg border border-y-zinc-200 shadow-md shadow-slate-300 transform transition duration-300 hover:shadow-lg hover:shadow-slate-400 cursor-pointer&quot;]/div[@class=&quot;product-image w-full h-[57%] p-1 overflow-hidden rounded-t-lg&quot;]</value>
+      <webElementGuid>5426a3d4-235f-4d3e-bcfe-15bde8e19ba9</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='productGallery']/div/div</value>
+      <webElementGuid>e3a0b462-0b78-4e4d-b7dc-5c3d680be2f0</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Add product'])[1]/following::div[6]</value>
+      <webElementGuid>cbc1bfb3-35aa-4076-a5c1-6b75dfbaf5e4</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Product'])[2]/following::div[6]</value>
+      <webElementGuid>88e1ce4e-1210-4408-a432-f6b57019736c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='aaaaa'])[1]/preceding::div[2]</value>
+      <webElementGuid>071abc2d-d5b9-45c0-aa6b-5f418ca785ac</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[3]/div/div</value>
+      <webElementGuid>67262070-9c14-463b-bb1c-b64b76295590</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Laptop Acer 15 inch'])[1]/preceding::div[2]</value>
+      <webElementGuid>2a11000f-931e-47b1-8372-982cd7ce2e9d</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>input_Cash_border border-gray-300 px-2 py-1_436590</name>
+   <tag></tag>
+   <elementGuidId>74e8fa46-c682-4980-85c2-d28011a6334c</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//input[@type='number']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>input.border.border-gray-300.px-2.py-1.rounded-md</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>input</value>
+      <webElementGuid>0fdc893e-ed51-406f-93a2-03bad07f2906</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>number</value>
+      <webElementGuid>54984f70-a48c-41cc-ad13-d7f440e32534</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>border border-gray-300 px-2 py-1 rounded-md</value>
+      <webElementGuid>ce373b28-2100-4a41-987d-40fc0680de8d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;root&quot;)/div[@class=&quot;h-screen max-h-screen overflow-auto flex flex-col&quot;]/div[@class=&quot;flex flex-1&quot;]/div[@class=&quot;w-full h-full p-4 bg-gray-200 overflow-hidden&quot;]/div[@class=&quot;bg-white rounded-md shadow-md h-[98%] max-h-[98%] overflow-hidden&quot;]/div[@class=&quot;bg-white w-full h-full p-4&quot;]/div[@class=&quot;fixed inset-0 z-50 bg-black bg-opacity-50 flex items-center justify-center&quot;]/div[@class=&quot;popup bg-white rounded-xl p-4 max-w-[1096px] w-full max-h-[650px] overflow-auto relative&quot;]/div[@class=&quot;w-full py-3 px-4 flex flex-row border-b-[1px] border-b-slate-400 mb-3&quot;]/div[@class=&quot;col-span-2 w-[45%]&quot;]/div[@class=&quot;w-full flex flex-col mx-auto gap-2&quot;]/div[@class=&quot;flex flex-row items-center gap-2&quot;]/input[@class=&quot;border border-gray-300 px-2 py-1 rounded-md&quot;]</value>
+      <webElementGuid>ed252883-f002-4f54-8892-decd2e4efae4</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//input[@type='number']</value>
+      <webElementGuid>18aa37a8-45cb-4271-80d2-e6b45f02c061</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='root']/div[2]/div[2]/div[2]/div/div/div[3]/div/div[4]/div[2]/div/div/input</value>
+      <webElementGuid>d29eed8f-7705-4d2b-b312-49267d31ee7d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[4]/div[2]/div/div/input</value>
+      <webElementGuid>e5205d88-cdfd-4701-9e8e-08f6af354696</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//input[@type = 'number']</value>
+      <webElementGuid>954ae5df-9df5-478b-b41a-731b7ef385ec</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

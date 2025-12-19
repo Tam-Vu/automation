@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_active_fixed inset-0 z-50 bg-black bg-o_c50e4e</name>
+   <tag></tag>
+   <elementGuidId>3da4632f-d3e5-4e14-beee-0abadd0d665a</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='root']/div[2]/div[2]/div[2]/div/div/div[3]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>div.fixed.inset-0.z-50.bg-black.bg-opacity-50.flex.items-center.justify-center</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>16f3ab7e-579a-4977-ab78-262b0f692411</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>fixed inset-0 z-50 bg-black bg-opacity-50 flex items-center justify-center</value>
+      <webElementGuid>19e6de41-e202-4fb3-b039-ed7d298dcffc</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Add new staffFull NameGenderMaleFemaleEmailStart DateBirthPhoneID NumberRoleManagerSale StaffInventory StaffRepair StaffCancelCreate</value>
+      <webElementGuid>cc10adc6-273c-43e7-8ab2-bdfb792d329d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;root&quot;)/div[@class=&quot;h-screen max-h-screen overflow-auto flex flex-col&quot;]/div[@class=&quot;flex flex-1&quot;]/div[@class=&quot;w-full h-full p-4 bg-gray-200 overflow-hidden&quot;]/div[@class=&quot;bg-white rounded-md shadow-md h-[98%] max-h-[98%] overflow-hidden&quot;]/div[@class=&quot;bg-white w-full h-full p-4&quot;]/div[@class=&quot;fixed inset-0 z-50 bg-black bg-opacity-50 flex items-center justify-center&quot;]</value>
+      <webElementGuid>38f3cc27-ccf4-41d1-812b-73651dcb7d31</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='root']/div[2]/div[2]/div[2]/div/div/div[3]</value>
+      <webElementGuid>65723cf3-8425-4a5b-8fef-186914b97421</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='active'])[5]/following::div[12]</value>
+      <webElementGuid>b06a618a-a714-4d8f-91b1-84c6b2361c87</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='nguyenvanc@gmail.com'])[1]/following::div[13]</value>
+      <webElementGuid>efb7ee00-3132-4811-a0f4-7b0d33e03335</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[2]/div[2]/div[2]/div/div/div[3]</value>
+      <webElementGuid>dca5bda8-e70b-465d-b250-b653339c1f61</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[(text() = 'Add new staffFull NameGenderMaleFemaleEmailStart DateBirthPhoneID NumberRoleManagerSale StaffInventory StaffRepair StaffCancelCreate' or . = 'Add new staffFull NameGenderMaleFemaleEmailStart DateBirthPhoneID NumberRoleManagerSale StaffInventory StaffRepair StaffCancelCreate')]</value>
+      <webElementGuid>f28be301-a461-448f-895e-edbc1c355a63</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

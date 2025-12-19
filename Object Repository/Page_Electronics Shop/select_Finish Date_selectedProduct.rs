@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>select_Finish Date_selectedProduct</name>
+   <tag></tag>
+   <elementGuidId>ee43fc84-3f85-413c-8e01-ca2ad1936c89</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>#selectedProduct</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//select[@id='selectedProduct']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>select</value>
+      <webElementGuid>f0d2b026-7bfd-4f3b-8a6b-a29e6c2ead77</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>selectedProduct</value>
+      <webElementGuid>43f20a48-3912-4737-b329-635744b58eb0</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>basis-[48%] w-full border border-gray-500 rounded-md p-1 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent hover:border-blue-500</value>
+      <webElementGuid>4f47b2f6-11be-4afb-9d7a-ce70e5ce3b22</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Choose productaaaaaLaptop 15 inchLaptop 14inch</value>
+      <webElementGuid>31fc21ec-5c0c-4d91-bc92-bf06757a70b9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;selectedProduct&quot;)</value>
+      <webElementGuid>6bf8461a-0b8d-4564-a082-7babaee78f75</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//select[@id='selectedProduct']</value>
+      <webElementGuid>a1d7dd71-5d01-4a5f-89ca-dfff1513ed63</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//form[@id='addRowForm']/select</value>
+      <webElementGuid>f3a26aaf-5b62-4169-aedf-a6af7b593d34</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Finish Date'])[2]/following::select[1]</value>
+      <webElementGuid>30a645bc-ade3-48db-a52d-72af584ecc3f</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Start Date'])[2]/following::select[1]</value>
+      <webElementGuid>d29e6dd1-63e9-45b5-9e88-c11c429303e6</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Add'])[1]/preceding::select[2]</value>
+      <webElementGuid>cc885bc5-6db0-4319-b88a-0b8949871869</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Columns'])[2]/preceding::select[2]</value>
+      <webElementGuid>03f6a872-0486-4b62-b405-a39120e0d91d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//select</value>
+      <webElementGuid>d8abf4e3-e35d-413a-b003-9a6ed1ca200b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//select[@id = 'selectedProduct' and (text() = 'Choose productaaaaaLaptop 15 inchLaptop 14inch' or . = 'Choose productaaaaaLaptop 15 inchLaptop 14inch')]</value>
+      <webElementGuid>760dae63-f672-4169-9095-1b5dc50d7044</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//select[@id = 'selectedProduct' and (text() = 'Choose productLaptop Acer 15 inchLaptop 14inchaaaaaLaptop 15 inch' or . = 'Choose productLaptop Acer 15 inchLaptop 14inchaaaaaLaptop 15 inch')]</value>
+      <webElementGuid>f47bd486-bf84-4e48-836e-08e7b119b5b9</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

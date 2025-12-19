@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>input_Add product_searchProductInput</name>
+   <tag></tag>
+   <elementGuidId>92b830a3-454c-45e1-84db-074add02a2cd</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//input[@id='searchProductInput']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#searchProductInput</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>input</value>
+      <webElementGuid>3a9d37a0-4da7-4565-9476-6b17eea2b8a6</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>text</value>
+      <webElementGuid>8024a90c-2d0e-4ef6-9cf6-91920c7d20b7</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>placeholder</name>
+      <type>Main</type>
+      <value>Search product</value>
+      <webElementGuid>b63f2c2f-c285-4887-b03f-80cd504594a8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>w-full p-2 rounded-md border-2 border-gray-500&#xd;
+            focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent&#xd;
+&#xd;
+            </value>
+      <webElementGuid>615952bf-b27c-4239-97d4-becab091525d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>searchProductInput</value>
+      <webElementGuid>dc58146f-413b-4fc8-b61d-0fb1691172b6</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;searchProductInput&quot;)</value>
+      <webElementGuid>58d27bea-9cf1-45e6-892d-f7f265f1c174</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//input[@id='searchProductInput']</value>
+      <webElementGuid>7691797d-dcdc-4dd9-a5f3-844bca081f2c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='root']/div[2]/div[2]/div[2]/div/div/div[2]/div/input</value>
+      <webElementGuid>bfc5986c-61ae-4907-8665-fdd55d5d833f</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//input</value>
+      <webElementGuid>2b559857-1865-4291-b12e-ceacd69db320</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//input[@type = 'text' and @placeholder = 'Search product' and @id = 'searchProductInput']</value>
+      <webElementGuid>895bbb59-ea97-41e2-930e-25cd4414449e</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

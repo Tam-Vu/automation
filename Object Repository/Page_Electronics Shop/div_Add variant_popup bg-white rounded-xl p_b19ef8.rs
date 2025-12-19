@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_Add variant_popup bg-white rounded-xl p_b19ef8</name>
+   <tag></tag>
+   <elementGuidId>f8448a97-6e79-4275-b2a4-0508c0eb26f5</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='root']/div[2]/div[2]/div[2]/div/div/div[5]/div</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>d01f120e-a4eb-4aac-9cf3-6192f10a14ae</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>popup bg-white rounded-xl p-4 w-1/2 min-w-[390px] overflow-y-auto flex flex-col gap-2</value>
+      <webElementGuid>aba519f3-1f12-400a-8b58-7abdbf6367c7</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Update productNameDescriptionthis is Laptop Asus 15 inchCategoryoffice laptopWarranty (month) CancelUpdate</value>
+      <webElementGuid>c3f7d23d-345b-4532-b0aa-b016f3bf9951</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;root&quot;)/div[@class=&quot;h-screen max-h-screen overflow-auto flex flex-col&quot;]/div[@class=&quot;flex flex-1&quot;]/div[@class=&quot;w-full h-full p-4 bg-gray-200 overflow-hidden&quot;]/div[@class=&quot;bg-white rounded-md shadow-md h-[98%] max-h-[98%] overflow-hidden&quot;]/div[@class=&quot;w-full flex flex-col p-4 gap-4&quot;]/div[@class=&quot;fixed inset-0 z-50 bg-black bg-opacity-50 flex items-center justify-center&quot;]/div[@class=&quot;popup bg-white rounded-xl p-4 w-1/2 min-w-[390px] overflow-y-auto flex flex-col gap-2&quot;]</value>
+      <webElementGuid>57826f18-2cae-4e98-82b6-5d2d50ac152d</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='root']/div[2]/div[2]/div[2]/div/div/div[5]/div</value>
+      <webElementGuid>f0f6b78b-7084-4279-b9db-f3be1a336fa5</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Add variant'])[1]/following::div[2]</value>
+      <webElementGuid>fcaae23c-810f-4d84-91b6-42a1aa0335fe</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='No rows'])[1]/following::div[15]</value>
+      <webElementGuid>04b07309-fc30-4f33-8934-0671790d5fbd</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[2]/div[2]/div[2]/div/div/div[5]/div</value>
+      <webElementGuid>e19f2648-98b4-46d2-896b-7645ddb4279c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[(text() = 'Update productNameDescriptionthis is Laptop Asus 15 inchCategoryoffice laptopWarranty (month) CancelUpdate' or . = 'Update productNameDescriptionthis is Laptop Asus 15 inchCategoryoffice laptopWarranty (month) CancelUpdate')]</value>
+      <webElementGuid>1a503b3f-8183-46dd-bda3-0a39501936a3</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>
